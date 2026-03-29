@@ -1,0 +1,6 @@
+.vscode/*
+*/*.dSYM
+*/*.out
+*.pdf
+.DS_Store
+*/*a
